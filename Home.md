@@ -5,3 +5,5 @@ This an ongoing project highlighting systems involving:
 3) Game of Life
 4) Brian's Brain
 5) Neuronal Cellular Automata
+6) Morris-Lecar
+7) Wilson-Cowan
