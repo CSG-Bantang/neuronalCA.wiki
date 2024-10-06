@@ -22,7 +22,7 @@ These are GOL patterns that returns to the initial state after finite number of 
 9: Pulsar (period 3) <br>
 10: Pentadecathlon (period 15)
 
-## D) Creepers and Spaceships** <br>
+## D) Creepers and Spaceships
 These are GOL patterns that continuously creeps or glides across the lattice [[6]](#6). Specify `system` as the number to observe the following: <br>
 11: Glider <br>
 12: Lightweight spaceship (LWSS) <br>
