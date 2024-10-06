@@ -1,7 +1,7 @@
 These systems involve solving for the snapshots of the spatiotemporal dynamics of a Game of Life CA  [[5,6]](#5).
 
 ## Usage
-Import the package by running  `import GameOfLife as GOL`. The `duration` specifies the number of snapshots to be recorded. To view the animation as GIF, use `GOL.animateGOL(soln, out='anim.gif')`. This will save a local file 'anim.gif'. White cells are "Alive" and black cells indicate "Dead".
+Import the package by running  `import GameOfLife as GOL`. The `duration` specifies the number of snapshots to be recorded. To view and save the animation as GIF, use `GOL.animateGOL(soln, out='anim.gif')`. This will save a local file 'anim.gif'. White cells are "Alive" and black cells indicate "Dead".
 
 ## A) Random Initial State
 Use `GOL.solveGOL(system=0, L=, p=, duration=)` to obtain the `duration` number of snapshots. The CA is set in a lattice size `L` and initialized with states from a uniform random distribution with state density "Alive":`p` and "Dead":`1-p`.
