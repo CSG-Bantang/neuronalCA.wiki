@@ -1,4 +1,4 @@
-# neuronal CA
+# neuronalCA
 * [Homepage](https://github.com/CSG-Bantang/neuronalCA/wiki)
 * [Hodgkin-Huxley](https://github.com/CSG-Bantang/neuronalCA/wiki/Hodgkin‐Huxley-(HH)-Systems)
 * [Logistic Map](https://github.com/CSG-Bantang/neuronalCA/wiki/Logistic-Map-(LM)-Systems)
