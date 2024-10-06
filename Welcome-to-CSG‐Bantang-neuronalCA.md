@@ -1,5 +1,3 @@
-# Welcome to CSG-Bantang/neuronalCA
-
 This an ongoing project highlighting systems involving:
 1) Hodgkin-Huxley
 2) Logistic Map
