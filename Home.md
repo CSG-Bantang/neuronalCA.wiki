@@ -7,3 +7,5 @@ This an ongoing project highlighting systems involving:
 5) Neuronal Cellular Automata
 6) Morris-Lecar
 7) Wilson-Cowan
+8) EEG Analysis
+9) fMRI Analysis
