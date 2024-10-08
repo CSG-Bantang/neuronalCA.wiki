@@ -21,7 +21,7 @@ Available totalistic rules are `'inner'` and `'outer'`. <br>
 ## C) Firing Condition
 Use `BB.solveBB(L=, duration=, dq=,df=, Lambda=,firingRule=)`.
 The firing condition specifies how "Q" will transition into "F".
-For example, if `Lambda=4,firingRule='<='`, then "Q"->"F" if $\rm{\# neighbors of Q} \leq \lambda$.
+For example, if `Lambda=4,firingRule='<='`, then "Q"->"F" if $ #\rm{F neighbors of Q} \leq \lambda$.
 
 
 ## Test Cases
