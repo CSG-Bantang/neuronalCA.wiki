@@ -31,10 +31,10 @@ A neuron in "R" will stay "R" for `tRefrac` timesteps.
 
 ## Test Cases
 Run `main.py` to test the following: <br>
-A) Original Brian's Brain: `BB.solveBB()`. <br>
-B) Toroidal, inner-totalistic, von Neumann BB: `BB.solveBB(neighborhood='vonNeumann',totalistic='inner')`. <br>
-C) Firing condition $\Lambda <= 4$: `BB.solveBB(Lambda=4, firingRule='<=')`. <br>
-D) Refractory period of 2 timesteps : `BB.solveBB(tRefrac=2)`.
+A) Original Brian's Brain: `soln=BB.solveBB()`. <br>
+B) Toroidal, inner-totalistic, von Neumann BB: `soln=BB.solveBB(neighborhood='vonNeumann',totalistic='inner')`. <br>
+C) Firing condition $\Lambda <= 4$: `soln=BB.solveBB(Lambda=4, firingRule='<=')`. <br>
+D) Refractory period of 2 timesteps : `soln=BB.solveBB(tRefrac=2)`.
 
 ## References
 
