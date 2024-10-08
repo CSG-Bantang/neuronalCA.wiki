@@ -8,19 +8,20 @@ The discrete states are as follows:
 - RebeccaPurple: "R", refractory
 
 ## A) Original Brian's Brain Rules
-Use `BB.solveBB(L=, duration=, dq=,df=)` to obtain the `duration` number of snapshots. The CA is set in a lattice size `L` and initialized with states from a distribution with state density "Q":`dq`, "F":`df`, and "R":`1-dq-df`.
+Use `BB.solveBB(L=, duration=, dq=,df=)` to obtain the `duration` number of snapshots. 
+The CA is set in a lattice size `L` and initialized with states from a distribution with state density "Q":`dq`, "F":`df`, and "R":`1-dq-df`.
 
 ## B) Lattice and Neighborhood Boundary Conditions
-Use `BB.solveBB(L=, duration=, dq=,df=, lattice=,neighborhood=,totalistic=,r=)`.
-Available lattice boundaries are `'toroidal'` and `'spherical'`.
-Available neighborhood boundaries are `'Moore'` and `'vonNeumann'`.
-Available totalistic rules are `'inner'` and `'outer'`.
+Use `BB.solveBB(L=, duration=, dq=,df=, lattice=,neighborhood=,totalistic=,r=)`. <br>
+Available lattice boundaries are `'toroidal'` and `'spherical'`. <br>
+Available neighborhood boundaries are `'Moore'` and `'vonNeumann'`. <br>
+Available totalistic rules are `'inner'` and `'outer'`. <br>
 *Currently, the radius of neighborhood `r` is not implemented.*
 
 ## C) Firing Condition
 Use `BB.solveBB(L=, duration=, dq=,df=, Lambda=,firingRule=)`.
 The firing condition specifies how "Q" will transition into "F".
-For example, if `Lambda=4,firingRule='<='`, then "Q"->"F" if $\rm{# neighbors of Q} \leq \lambda$.
+For example, if `Lambda=4,firingRule='<='`, then "Q"->"F" if $\rm{\# neighbors of Q} \leq \lambda$.
 
 
 ## Test Cases
