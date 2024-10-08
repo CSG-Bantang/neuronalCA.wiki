@@ -13,21 +13,28 @@ The CA is set in a lattice size `L` and initialized with states from a distribut
 
 ## B) Lattice and Neighborhood Boundary Conditions
 Use `BB.solveBB(L=, duration=, dq=,df=, lattice=,neighborhood=,totalistic=,r=)`. <br>
-Available lattice boundaries are `'toroidal'` and `'spherical'`. <br>
-Available neighborhood boundaries are `'Moore'` and `'vonNeumann'`. <br>
-Available totalistic rules are `'inner'` and `'outer'`. <br>
+Allowed lattice boundaries are `'toroidal'` and `'spherical'`. <br>
+Allowed neighborhood boundaries are `'Moore'` and `'vonNeumann'`. <br>
+Allowed totalistic rules are `'inner'` and `'outer'`. <br>
 *Currently, the radius of neighborhood `r` is not implemented.*
 
 ## C) Firing Condition
 Use `BB.solveBB(L=, duration=, dq=,df=, Lambda=,firingRule=)`.
 The firing condition specifies how "Q" will transition into "F".
-For example, if `Lambda=4,firingRule='<='`, then "Q"->"F" if total F neighbors of Q $\leq \lambda$.
+For example, if `Lambda=4, firingRule='<='`, then "Q"->"F" if $\Lambda \leq \lambda$, where $\Lambda$: total "F" neighbors of "Q". <br>
+Allowed firing rules are `'='`, `'>'`, `'<'`, `'>='`, `'<='`.
 
+## D) Refractory Condition
+Use `BB.solveBB(L=, duration=, dq=,df=, tRefrac=)`.
+The refractory condition specifies how "R" will transition into "Q".
+A neuron in "R" will stay "R" for `tRefrac` timesteps.
 
 ## Test Cases
 Run `main.py` to test the following: <br>
-A) Random initial state: `soln=GOL.solveGOL(system=0, L=50, p=0.5, duration=30)`.<br>
-B) Glider : `GOL.solveGOL(system=11, duration=30)`.
+A) Original Brian's Brain: `BB.solveBB()`. <br>
+B) Toroidal, inner-totalistic, von Neumann BB: `BB.solveBB(neighborhood='vonNeumann',totalistic='inner')`. <br>
+C) Firing condition $\Lambda <= 4$: `BB.solveBB(Lambda=4, firingRule='<=')`. <br>
+D) Refractory period of 2 timesteps : `BB.solveBB(tRefrac=2)`.
 
 ## References
 
