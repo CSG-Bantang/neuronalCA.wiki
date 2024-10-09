@@ -32,8 +32,8 @@ Run `main.py` to test the following: <br>
 A) Steady-state: `x, t = LM.solveLM(r, x0, ti=0, tf=50, dt=1)`, compare with varying `r` and `x0`, $r=[0,1,2,3,4]$ and $x_0=[0.25, 0.5, 0.9]$. <br>
 B) Return map: `x, y = LM.logisticReturnMap(r)`, compare with varying `r`, $r=[0,1,2,3,4]$.
 C1) Logistic CA with Uniform Initial Distr.: `soln=LM.solveLCA(rate=4)`. <br>
-C2) Logistic CA with Beta Initial Distr. of shape parameters $a$ and $b$: `soln=LM.solveLCA(rate=4, a=5, b=3) <br>
-C3) Logistic CA with Beta Initial Distr. of shape parameters $\mu$ and $\nu$: `soln=LM.solveLCA(rate=4, mu=0.8, nu=2) <br>
+C2) Logistic CA with Beta Initial Distr. of shape parameters $a$ and $b$: `soln=LM.solveLCA(rate=4, a=5, b=3)` <br>
+C3) Logistic CA with Beta Initial Distr. of shape parameters $\mu$ and $\nu$: `soln=LM.solveLCA(rate=4, mu=0.8, nu=2)` <br>
 D) Toroidal, inner-totalistic, von Neumann LCA: `soln=LM.solveLCA(neighborhood='vonNeumann',totalistic='inner')`. <br>
 
 
