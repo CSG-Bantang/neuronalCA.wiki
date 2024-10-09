@@ -5,7 +5,8 @@ This an ongoing project highlighting systems involving:
 ### 3) [Game of Life](https://github.com/CSG-Bantang/neuronalCA/wiki/Game-of-Life-(GOL)-Cellular-Automata-(CA))
 ### 4) [Brian's Brain](https://github.com/CSG-Bantang/neuronalCA/wiki/Brian's-Brain-(BB)-Cellular-Automata-(CA))
 ### 5) [Neuronal Cellular Automata]
-### 6) [Morris-Lecar]
-### 7) [Wilson-Cowan]
-### 8) [EEG Analysis]
-### 9) [fMRI Analysis]
+### 6) [Neuronal Voronoi]
+### 7) [Morris-Lecar]
+### 8) [Wilson-Cowan]
+### 9) [EEG Analysis]
+### 10) [fMRI Analysis]
