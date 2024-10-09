@@ -15,7 +15,7 @@ Use `LM.solveLCA(rate=, L=, duration=, init=, **kwargs)` to obtain snapshots for
 The input to the logistic equation is given by the average $x$ of the neighboring cells. <br>
 The CA is set in a lattice size `L` and initialized with states from a distribution given by `init`. <br>
 If `init='uniform'`, then the CA is initialized with from uniform random distribution from [0,1]. <br>
-If `init='beta', then the CA is initialized with from a beta distribution [[5]](#5) with shape parameters `a=, b=`.  <br>
+If `init='beta'`, then the CA is initialized with from a beta distribution [[5]](#5) with shape parameters `a=, b=`.  <br>
 Alternatively, the shape of beta can be specified by `mu=, nu=` to change the mean value $\mu$ with a precision $\nu$ [[5]](#5). <br>
 Note: In Bayes theorem, $\nu$ is referred as the sample size. <br>
 
