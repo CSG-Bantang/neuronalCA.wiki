@@ -8,7 +8,7 @@ The discrete states are as follows:
 - RebeccaPurple: "R", refractory
 
 ## A) Original Brian's Brain Rules
-Use `BB.solveBB(L=, duration=, dq=,df=)` to obtain the `duration` number of snapshots. 
+Use `BB.solveBB(L=, duration=, dq=,df=)` to obtain snapshots for a given `duration`. 
 The CA is set in a lattice size `L` and initialized with states from a distribution with state density "Q":`dq`, "F":`df`, and "R":`1-dq-df`.
 
 ## B) Lattice and Neighborhood Boundary Conditions
